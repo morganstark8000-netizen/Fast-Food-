@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ram Ji Fast Food | Home</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<header class="sticky-header">
+  <div class="logo"><i class="fa-solid fa-fire-flame-curved"></i> Ram Ji <span>Fast Food</span></div>
+  <nav class="desktop-nav"><a href="index.html" class="active">Home</a><a href="menu.html">Menu</a><a href="snacks.html">Bhelpuri & Snacks</a><a href="orders.html">My Orders</a><a href="contact.html">Contact</a></nav>
+  <div class="header-actions"><a href="menu.html" class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></a><a href="cart.html" class="cart-icon"><i class="fa-solid fa-cart-shopping"></i><span class="badge" id="cartCount">0</span></a><a href="menu.html" class="btn-order">Order Now</a></div>
+</header>
+<section class="hero-slider-container">
+  <div class="slider-wrapper">
+    <div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=80');"><div class="slide-content"><span class="veg-badge">100% Veg • Fresh • Hygienic</span><h1>Taste of India, Served Hot!</h1><p>Craving pizza, burgers, ice cream? We've got your favorite fast food cravings covered.</p><a href="menu.html" class="slide-btn">Order Now <i class="fa-solid fa-arrow-right"></i></a></div></div>
+    <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1200&q=80');"><div class="slide-content"><span class="veg-badge">Fresh Burgers</span><h1>Juicy Burgers, Just for You!</h1><p>Experience the crunch and flavor of our signature veg burgers.</p><a href="menu.html" class="slide-btn">View Menu <i class="fa-solid fa-arrow-right"></i></a></div></div>
+    <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=1200&q=80');"><div class="slide-content"><span class="veg-badge">Sweet Treats</span><h1>Cool Down with Ice Cream!</h1><p>Vanilla, Chocolate, Butterscotch - pick your favorite flavor.</p><a href="menu.html" class="slide-btn">Explore <i class="fa-solid fa-arrow-right"></i></a></div></div>
+  </div>
+  <div class="slider-dots"><span class="dot active" onclick="goToSlide(0)"></span><span class="dot" onclick="goToSlide(1)"></span><span class="dot" onclick="goToSlide(2)"></span></div>
+</section>
+<section class="trust-section">
+  <div class="trust-item"><i class="fa-solid fa-clock"></i> Fast Delivery<br><small>20-30 mins</small></div>
+  <div class="trust-item"><i class="fa-solid fa-leaf"></i> Made Fresh Daily</div>
+  <div class="trust-item"><i class="fa-solid fa-check-circle"></i> Pure Veg Options</div>
+</section>
+<section class="menu-section">
+  <h2 style="text-align:center;font-size:2.5rem;">Our Specials</h2>
+  <p style="text-align:center;color:var(--text-gray);margin-bottom:40px;">Handpicked favorites just for you</p>
+  <div class="cards-grid" id="specialsRoot"></div>
+</section>
+<!-- ABOUT 3D (moved from about.html) -->
+<section class="about3d">
+  <h2>Our Story • Since 2015</h2>
+  <p class="sub">Serving warmth & flavor to Jaipur</p>
+  <div class="about3d-flex">
+    <div class="about3d-img"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600&q=80" alt="Our Food"></div>
+    <div class="about3d-text">
+      <p>Started in 2015 on MG Road, Jaipur, Ram Ji Fast Food has been serving the most authentic and hygienic <b>100% pure veg</b> fast food to our loved customers.</p>
+      <p>Fresh ingredients sourced daily from local markets, hot & fresh food delivered to your doorstep within <b>20-30 minutes</b>.</p>
+    </div>
+  </div>
+  <div class="tilt-grid">
+    <div class="tilt"><i class="fa-solid fa-utensils"></i><h3>Our Story</h3><p>Authentic taste since 2015 on MG Road, Jaipur.</p></div>
+    <div class="tilt"><i class="fa-solid fa-leaf"></i><h3>100% Pure Veg</h3><p>Only vegetarian, fresh daily from local markets.</p></div>
+    <div class="tilt"><i class="fa-solid fa-truck-fast"></i><h3>Fast Delivery</h3><p>Hot & fresh at your door in 20-30 minutes.</p></div>
+  </div>
+</section>
+<footer>
+  <div class="footer-info"><h4>Ram Ji Fast Food</h4><p>Serving warmth & flavor since 2015</p></div>
+  <div class="footer-contact"><p><i class="fa-solid fa-location-dot"></i> 12, MG Road, Jaipur, Rajasthan 302001</p><p><i class="fa-solid fa-phone"></i> +91 98765 43210</p><p><i class="fa-solid fa-clock"></i> Open daily: 10AM – 11PM</p></div>
+  <div class="footer-social"><a href="https://instagram.com/bhakti_saaagar" target="_blank"><i class="fa-brands fa-instagram"></i></a><a href="#"><i class="fa-brands fa-facebook"></i></a><a href="#"><i class="fa-brands fa-whatsapp"></i></a></div>
+  <div class="footer-bottom">© 2024 Ram Ji Fast Food. All rights reserved.</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

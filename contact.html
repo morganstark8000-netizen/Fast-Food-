@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ram Ji Fast Food | Contact</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<header class="sticky-header">
+  <div class="logo"><i class="fa-solid fa-fire-flame-curved"></i> Ram Ji <span>Fast Food</span></div>
+  <nav class="desktop-nav"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="snacks.html">Bhelpuri & Snacks</a><a href="orders.html">My Orders</a><a href="contact.html" class="active">Contact</a></nav>
+  <div class="header-actions"><a href="menu.html" class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></a><a href="cart.html" class="cart-icon"><i class="fa-solid fa-cart-shopping"></i><span class="badge" id="cartCount">0</span></a><a href="menu.html" class="btn-order">Order Now</a></div>
+</header>
+<section class="page-header"><h1>Contact Us</h1><p>We'd love to hear from you</p></section>
+<section class="info-grid">
+  <div class="info-card"><i class="fa-solid fa-location-dot"></i><h3>Visit Us</h3><p>12, MG Road, Jaipur, Rajasthan 302001</p></div>
+  <div class="info-card"><i class="fa-solid fa-phone"></i><h3>Call Us</h3><p>+91 98765 43210</p></div>
+  <div class="info-card"><i class="fa-solid fa-clock"></i><h3>Open Hours</h3><p>10:00 AM - 11:00 PM<br>Open all 7 days</p></div>
+</section>
+<form class="contact-form" onsubmit="event.preventDefault();alert('Message sent! We will contact you soon.');this.reset();">
+  <h2 style="text-align:center;margin-bottom:20px;color:var(--orange);">Send us a Message</h2>
+  <input type="text" placeholder="Your Name" required>
+  <input type="tel" placeholder="Your Phone" required>
+  <textarea rows="4" placeholder="Your Message" required></textarea>
+  <button type="submit">Send Message</button>
+</form>
+<footer>
+  <div class="footer-info"><h4>Ram Ji Fast Food</h4></div>
+  <div class="footer-contact"><p><i class="fa-solid fa-phone"></i> +91 98765 43210</p></div>
+  <div class="footer-bottom">© 2024 Ram Ji Fast Food. All rights reserved.</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
