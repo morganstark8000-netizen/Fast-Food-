@@ -1,11 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#D94A0A">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>Ram Ji Fast Food | Contact</title>
-<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="style.css?v=3">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<script src="script.js?v=3" defer></script>
 </head>
 <body>
 <header class="sticky-header">
@@ -15,22 +24,17 @@
 </header>
 <section class="page-header"><h1>Contact Us</h1><p>We'd love to hear from you</p></section>
 <section class="info-grid">
-  <div class="info-card"><i class="fa-solid fa-location-dot"></i><h3>Visit Us</h3><p>12, MG Road, Jaipur, Rajasthan 302001</p></div>
+  <div class="info-card"><i class="fa-solid fa-location-dot"></i><h3>Visit Us</h3><p>Radha Krishna Puram, Shikohabad 283135</p></div>
   <div class="info-card"><i class="fa-solid fa-phone"></i><h3>Call Us</h3><p>+91 98765 43210</p></div>
-  <div class="info-card"><i class="fa-solid fa-clock"></i><h3>Open Hours</h3><p>10:00 AM - 11:00 PM<br>Open all 7 days</p></div>
+  <div class="info-card"><i class="fa-solid fa-clock"></i><h3>Open Hours</h3><p>1:30 PM - 9:20 PM<br>Open all 7 days</p></div>
 </section>
 <form class="contact-form" onsubmit="event.preventDefault();alert('Message sent! We will contact you soon.');this.reset();">
-  <h2 style="text-align:center;margin-bottom:20px;color:var(--orange);">Send us a Message</h2>
+  <h2 style="text-align:center;margin-bottom:18px;color:var(--orange)">Send us a Message</h2>
   <input type="text" placeholder="Your Name" required>
   <input type="tel" placeholder="Your Phone" required>
   <textarea rows="4" placeholder="Your Message" required></textarea>
   <button type="submit">Send Message</button>
 </form>
-<footer>
-  <div class="footer-info"><h4>Ram Ji Fast Food</h4></div>
-  <div class="footer-contact"><p><i class="fa-solid fa-phone"></i> +91 98765 43210</p></div>
-  <div class="footer-bottom">© 2024 Ram Ji Fast Food. All rights reserved.</div>
-</footer>
-<script src="script.js"></script>
+<footer></footer>
 </body>
 </html>

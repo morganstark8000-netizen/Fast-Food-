@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#D94A0A">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Ram Ji Fast Food | Profile</title>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="style.css?v=3">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<script src="script.js?v=3" defer></script>
+</head>
+<body>
+<header class="sticky-header">
+  <div class="logo"><i class="fa-solid fa-fire-flame-curved"></i> Ram Ji <span>Fast Food</span></div>
+  <nav class="desktop-nav"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="snacks.html">Bhelpuri & Snacks</a><a href="orders.html">My Orders</a><a href="contact.html">Contact</a></nav>
+  <div class="header-actions"><a href="menu.html" class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></a><a href="cart.html" class="cart-icon"><i class="fa-solid fa-cart-shopping"></i><span class="badge" id="cartCount">0</span></a><a href="menu.html" class="btn-order">Order Now</a></div>
+</header>
+<section class="profile-head"><h1><i class="fa-solid fa-user"></i> My Profile</h1><p>Ram Ji Fast Food • Shikohabad</p></section>
+<div class="gold-box"><small>LOYALTY POINTS</small><b id="pointsVal">250</b><small>200=1 • 500=2 • 1000=20 points</small></div>
+<div class="profile-menu">
+  <a href="orders.html"><i class="fa-solid fa-receipt"></i> My Orders</a>
+  <a href="admin.html"><i class="fa-solid fa-lock"></i> Admin Panel</a>
+  <a href="#savedAddr"><i class="fa-solid fa-location-dot"></i> Saved Address</a>
+  <a href="#help"><i class="fa-solid fa-circle-question"></i> Help</a>
+  <button id="logoutBtn"><i class="fa-solid fa-right-from-bracket"></i> Logout</button>
+</div>
+<div class="panel" id="savedAddr"><h2>Saved Address</h2><div class="order-card" id="savedAddrBox"></div></div>
+<div class="panel" id="help"><h2>Help</h2><div class="order-card"><p><b>Order kaise karein?</b> Menu se item add karo → Cart → Place Order → Insta/WhatsApp pe bhejo.</p><p><b>Payment?</b> Sirf Cash on Delivery (COD).</p><p><b>Delivery time?</b> 1:30 PM – 9:20 PM, ~20-30 min.</p><p><b>Points?</b> Har order ke subtotal pe: ₹200=1, ₹500=2, ₹1000=20. Starting bonus 250.</p></div></div>
+<footer></footer>
+</body>
+</html>
